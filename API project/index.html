@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Ghostly Hunter App</title>
+</head>
+<body>
+    <h1>Ghostly Hunter App</h1>
+    <div class="location-picker">
+        <label for="location-select">Choose a location:</label>
+        <select id="location-select" name="location">
+            <option value="unknown" data-img="https://static.vecteezy.com/system/resources/thumbnails/060/573/630/small/3d-black-question-mark-symbol-png.png">Unknown</option>
+            <option value="mansion" data-img="https://d23.com/app/uploads/2015/07/haunted-mansion-feat2.png">Mansion</option>
+            <option value="asylum" data-img="https://i.ytimg.com/vi/m2pztXluWNM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDDaiIvpZdriqR7JCz8Zvx550MQSw">Asylum</option>
+            <option value="farm" data-img="https://i.pinimg.com/736x/f3/e8/0d/f3e80d1e7363e2ffdd988de469eb73bc.jpg">Farm</option>
+            <option value="basement" data-img="https://t3.ftcdn.net/jpg/02/79/42/84/360_F_279428464_olMkdJ19qqsZNYlbWT4ntPe7tcFk1THf.jpg">Basement</option>
+        </select>
+
+        <button id="submit-btn" type="button">Submit</button>
+
+        <div class="location-preview">
+            <h2 id="location-name">Selected location: Unknown</h2>
+            <img id="location-image" src="" alt="Selected location" style="width:600px; height:400px; object-fit:cover; display:block; margin:0 auto;">
+        </div>
+    </div>
+    <div id="ghosts-container">
+        <h2>Detected Ghosts:</h2>
+        <p id="ghosts-count">0 ghosts detected</p>
+        <p id="ghosts-types">Types of ghosts: None</p>
+        <p id="ghosts-description">Description: None</p>
+        <ul id="ghosts-list"></ul>
+    </div>
+    <button id="scan-btn" type="button">Scan for Ghosts</button>
+
+    <button id="view-ghosts-btn" type="button">View Ghosts</button>
+
+        <script src="script.js" defer></script>
+
+</body>
+</html>

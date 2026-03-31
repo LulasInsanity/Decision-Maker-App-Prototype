@@ -1,0 +1,109 @@
+[
+    {
+        "id": "banshee",
+        "type": "Banshee",
+        "name": "Banshee",
+        "description": "A wailing spirit that heralds death; vocal manifestations are common.",
+        "danger": 4,
+        "evidence": ["auditory", "cold_spot", "EMF"],
+        "preferred_environment": ["old_houses", "cemeteries", "mansion"]
+    },
+    {
+        "id": "revenant",
+        "type": "Revenant",
+        "name": "Revenant",
+        "description": "A vengeful ghost with focused, aggressive intent toward specific targets.",
+        "danger": 5,
+        "preferred_environment": ["sites_of_violence", "grave_sites"]
+    },
+    {
+        "id": "poltergeist",
+        "type": "Poltergeist",
+        "name": "Poltergeist",
+        "description": "An entity that manipulates physical objects and generates loud disturbances.",
+        "danger": 3,
+        "preferred_environment": ["occupied_homes", "schools"]
+    },
+    {
+        "id": "phantom",
+        "type": "Phantom",
+        "name": "Phantom",
+        "description": "A visual apparition; sightings are primarily visual and fleeting.",
+        "danger": 2,
+        "preferred_environment": ["isolated_locations", "historic_sites", "mansion"]
+    },
+    {
+        "id": "wraith",
+        "type": "Wraith",
+        "name": "Wraith",
+        "description": "A shadowy, intangible presence often associated with cold and dread.",
+        "danger": 4,
+        "preferred_environment": ["moors", "abandoned_buildings", "farm"]
+    },
+    {
+        "id": "shade",
+        "type": "Shade",
+        "name": "Shade",
+        "description": "A passive, lingering spirit tied to a location or object.",
+        "danger": 1,
+        "evidence": ["residual_energy", "minor_temperature_change"],
+        "preferred_environment": ["heirlooms", "family_homes", "farm"]
+    },
+    {
+        "id": "specter",
+        "type": "Specter",
+        "name": "Specter",
+        "description": "A classic ghost that can interact minimally with the living world.",
+        "danger": 2,
+        "preferred_environment": ["old_hotels", "theaters", "mansion"]
+    },
+    {
+        "id": "haunt",
+        "type": "Haunt",
+        "name": "Haunt",
+        "description": "A persistent pattern of repeated phenomena localized to a building or area.",
+        "danger": 2,
+        "preferred_environment": ["houses", "workplaces", "mansion"]
+    },
+    {
+        "id": "yurei",
+        "type": "Yurei",
+        "name": "Yurei",
+        "description": "A Japanese-style restless spirit bound by strong emotion, often tied to betrayal or sorrow.",
+        "danger": 3,
+        "preferred_environment": ["shrines", "sites_of_tragedy"]
+    },
+    {
+        "id": "oni",
+        "type": "Oni",
+        "name": "Oni",
+        "description": "A malevolent, often corporeal spirit known for aggression and territoriality.",
+        "danger": 5,
+        "preferred_environment": ["remote_villages", "ancient_sites", "farm"]
+    },
+    {
+        "id": "apparition",
+        "type": "Apparition",
+        "name": "Apparition",
+        "description": "A temporary materialization of a once-living person, often tied to memory.",
+        "danger": 1,
+        "preferred_environment": ["memorials", "personal_spaces"]
+    },
+    {
+        "id": "shadow_spirit",
+        "type": "Shadow Spirit",
+        "name": "Shadow Spirit",
+        "description": "An amorphous dark presence that interferes with light and electronics.",
+        "danger": 3,
+        "preferred_environment": ["underground_structures", "basement"]
+    },
+    {
+        "id": "Samuel",
+        "type": "Samuel",
+        "name": "Samuel",
+        "description": "Evil man who won't let us live in Tuskgee Airmen Way",
+        "danger": 999999999,
+        "preferred_environment": ["basement"]
+    }
+
+]

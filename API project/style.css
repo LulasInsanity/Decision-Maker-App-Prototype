@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Lumanosimo&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Titan+One&display=swap');
+
+body {
+    font-family: Rubik, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color:white;
+    display: block;
+    margin:0 auto;
+    text-align: center;
+}
+
+button {
+    background-color: #333333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+select {
+    background-color: #333333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
