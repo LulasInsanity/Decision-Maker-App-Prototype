@@ -29,3 +29,46 @@ select {
     cursor: pointer;
     font-size: 18px;
 }
+#location-image{
+    width: 600px;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+        margin:0 auto;
+        text-align: center;
+    }
+    
+    button, select {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+
+    #ghosts-container {
+        padding: 10px;
+    }
+
+    #ghosts-list {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    #ghosts-list li {
+        padding: 5px 0;
+    }
+    #location-image{
+        width: 50%;
+    }
+    #ghost-image{
+        width: 50%;
+    }
+    #ghosts-container{
+        display: block;
+        margin:0 auto;
+        text-align: center;
+    }
+    #ghost-image{
+        width: 50px;
+    }   
+}

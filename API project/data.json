@@ -102,8 +102,24 @@
         "type": "Samuel",
         "name": "Samuel",
         "description": "Evil man who won't let us live in Tuskgee Airmen Way",
-        "danger": 999999999,
+        "danger": 3,
         "preferred_environment": ["basement"]
+    },
+    {
+        "id": "Thaye",
+        "type": "Thaye",
+        "name": "Thaye",
+        "description": "A mysterious entity with unknown motives and behaviors.",
+        "danger": 2,
+        "preferred_environment": ["basement"]
+    },
+    {
+        "id": "Lurker",
+        "type": "Lurker",
+        "name": "Lurker",
+        "description": "An unseen presence that observes and follows individuals without direct interaction.",
+        "danger": 2,
+        "preferred_environment": ["dark_corners", "closets", "basement"]
     }
 
 ]
